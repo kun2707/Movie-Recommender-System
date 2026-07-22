@@ -209,6 +209,8 @@ The application will open in your browser.
 * Titan A.E.
 
 The recommendations are generated based on similarity in movie content and metadata.
+<img width="977" height="667" alt="image" src="https://github.com/user-attachments/assets/12b5dcc1-a985-4242-8e4e-4fad375f727c" />
+
 
 ---
 
